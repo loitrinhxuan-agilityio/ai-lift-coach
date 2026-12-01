@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T07:43:40+00:00",
+  "title": "Design System: AI Lift Coach",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Gym Floor",
+        "canonical": "#111113",
+        "tonalRamp": [
+          "oklch(15.0% 0.002 286.0)",
+          "oklch(26.4% 0.002 286.0)",
+          "oklch(37.9% 0.003 286.0)",
+          "oklch(49.3% 0.003 286.0)",
+          "oklch(60.7% 0.004 286.0)",
+          "oklch(72.1% 0.003 286.0)",
+          "oklch(83.6% 0.003 286.0)",
+          "oklch(95.0% 0.002 286.0)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Card Black",
+        "canonical": "#19191b",
+        "tonalRamp": [
+          "oklch(15.0% 0.002 286.1)",
+          "oklch(26.4% 0.002 286.1)",
+          "oklch(37.9% 0.003 286.1)",
+          "oklch(49.3% 0.003 286.1)",
+          "oklch(60.7% 0.004 286.1)",
+          "oklch(72.1% 0.003 286.1)",
+          "oklch(83.6% 0.003 286.1)",
+          "oklch(95.0% 0.002 286.1)"
+        ]
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Raised Charcoal",
+        "canonical": "#222225",
+        "tonalRamp": [
+          "oklch(15.0% 0.002 286.0)",
+          "oklch(26.4% 0.003 286.0)",
+          "oklch(37.9% 0.004 286.0)",
+          "oklch(49.3% 0.005 286.0)",
+          "oklch(60.7% 0.006 286.0)",
+          "oklch(72.1% 0.005 286.0)",
+          "oklch(83.6% 0.004 286.0)",
+          "oklch(95.0% 0.003 286.0)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#2a2a2e",
+        "tonalRamp": [
+          "oklch(15.0% 0.003 285.9)",
+          "oklch(26.4% 0.004 285.9)",
+          "oklch(37.9% 0.005 285.9)",
+          "oklch(49.3% 0.006 285.9)",
+          "oklch(60.7% 0.007 285.9)",
+          "oklch(72.1% 0.006 285.9)",
+          "oklch(83.6% 0.005 285.9)",
+          "oklch(95.0% 0.004 285.9)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Lit Hairline",
+        "canonical": "#4a4a52",
+        "tonalRamp": [
+          "oklch(15.0% 0.005 285.8)",
+          "oklch(26.4% 0.007 285.8)",
+          "oklch(37.9% 0.009 285.8)",
+          "oklch(49.3% 0.011 285.8)",
+          "oklch(60.7% 0.013 285.8)",
+          "oklch(72.1% 0.011 285.8)",
+          "oklch(83.6% 0.009 285.8)",
+          "oklch(95.0% 0.007 285.8)"
+        ]
+      },
+      "text": {
+        "role": "primary",
+        "displayName": "Chalk White",
+        "canonical": "#f4f4f5",
+        "tonalRamp": [
+          "oklch(15.0% 0.001 286.4)",
+          "oklch(26.4% 0.001 286.4)",
+          "oklch(37.9% 0.001 286.4)",
+          "oklch(49.3% 0.001 286.4)",
+          "oklch(60.7% 0.001 286.4)",
+          "oklch(72.1% 0.001 286.4)",
+          "oklch(83.6% 0.001 286.4)",
+          "oklch(95.0% 0.001 286.4)"
+        ]
+      },
+      "text-2": {
+        "role": "neutral",
+        "displayName": "Soft White",
+        "canonical": "#d7d7db",
+        "tonalRamp": [
+          "oklch(15.0% 0.002 286.3)",
+          "oklch(26.4% 0.003 286.3)",
+          "oklch(37.9% 0.004 286.3)",
+          "oklch(49.3% 0.005 286.3)",
+          "oklch(60.7% 0.005 286.3)",
+          "oklch(72.1% 0.005 286.3)",
+          "oklch(83.6% 0.004 286.3)",
+          "oklch(95.0% 0.003 286.3)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Quiet Grey",
+        "canonical": "#a1a1aa",
+        "tonalRamp": [
+          "oklch(15.0% 0.005 286.1)",
+          "oklch(26.4% 0.007 286.1)",
+          "oklch(37.9% 0.009 286.1)",
+          "oklch(49.3% 0.011 286.1)",
+          "oklch(60.7% 0.013 286.1)",
+          "oklch(72.1% 0.011 286.1)",
+          "oklch(83.6% 0.009 286.1)",
+          "oklch(95.0% 0.007 286.1)"
+        ]
+      },
+      "muscle": {
+        "role": "secondary",
+        "displayName": "Muscle Coral",
+        "canonical": "#ee8079",
+        "tonalRamp": [
+          "oklch(15.0% 0.055 24.8)",
+          "oklch(26.4% 0.075 24.8)",
+          "oklch(37.9% 0.096 24.8)",
+          "oklch(49.3% 0.117 24.8)",
+          "oklch(60.7% 0.134 24.8)",
+          "oklch(72.1% 0.114 24.8)",
+          "oklch(83.6% 0.093 24.8)",
+          "oklch(95.0% 0.073 24.8)"
+        ]
+      },
+      "muscle-dim": {
+        "role": "secondary",
+        "displayName": "Dim Coral",
+        "canonical": "#4b3033",
+        "tonalRamp": [
+          "oklch(15.0% 0.016 12.1)",
+          "oklch(26.4% 0.022 12.1)",
+          "oklch(37.9% 0.028 12.1)",
+          "oklch(49.3% 0.034 12.1)",
+          "oklch(60.7% 0.039 12.1)",
+          "oklch(72.1% 0.033 12.1)",
+          "oklch(83.6% 0.027 12.1)",
+          "oklch(95.0% 0.021 12.1)"
+        ]
+      },
+      "figure": {
+        "role": "neutral",
+        "displayName": "Figure Muscle",
+        "canonical": "#4a4a53",
+        "tonalRamp": [
+          "oklch(15.0% 0.006 285.7)",
+          "oklch(26.4% 0.008 285.7)",
+          "oklch(37.9% 0.010 285.7)",
+          "oklch(49.3% 0.013 285.7)",
+          "oklch(60.7% 0.015 285.7)",
+          "oklch(72.1% 0.012 285.7)",
+          "oklch(83.6% 0.010 285.7)",
+          "oklch(95.0% 0.008 285.7)"
+        ]
+      },
+      "figure-base": {
+        "role": "neutral",
+        "displayName": "Figure Body",
+        "canonical": "#2c2c33",
+        "tonalRamp": [
+          "oklch(15.0% 0.005 285.6)",
+          "oklch(26.4% 0.007 285.6)",
+          "oklch(37.9% 0.009 285.6)",
+          "oklch(49.3% 0.011 285.6)",
+          "oklch(60.7% 0.012 285.6)",
+          "oklch(72.1% 0.011 285.6)",
+          "oklch(83.6% 0.009 285.6)",
+          "oklch(95.0% 0.007 285.6)"
+        ]
+      },
+      "figure-edge": {
+        "role": "neutral",
+        "displayName": "Figure Edge",
+        "canonical": "#55555e",
+        "tonalRamp": [
+          "oklch(15.0% 0.006 285.8)",
+          "oklch(26.4% 0.008 285.8)",
+          "oklch(37.9% 0.010 285.8)",
+          "oklch(49.3% 0.012 285.8)",
+          "oklch(60.7% 0.014 285.8)",
+          "oklch(72.1% 0.012 285.8)",
+          "oklch(83.6% 0.010 285.8)",
+          "oklch(95.0% 0.008 285.8)"
+        ]
+      },
+      "chart": {
+        "role": "tertiary",
+        "displayName": "History Blue",
+        "canonical": "#6c86d9",
+        "tonalRamp": [
+          "oklch(15.0% 0.051 269.4)",
+          "oklch(26.4% 0.071 269.4)",
+          "oklch(37.9% 0.091 269.4)",
+          "oklch(49.3% 0.110 269.4)",
+          "oklch(60.7% 0.127 269.4)",
+          "oklch(72.1% 0.108 269.4)",
+          "oklch(83.6% 0.088 269.4)",
+          "oklch(95.0% 0.069 269.4)"
+        ]
+      },
+      "good": {
+        "role": "tertiary",
+        "displayName": "Status Green",
+        "canonical": "#8bd17c",
+        "tonalRamp": [
+          "oklch(15.0% 0.054 140.1)",
+          "oklch(26.4% 0.075 140.1)",
+          "oklch(37.9% 0.096 140.1)",
+          "oklch(49.3% 0.116 140.1)",
+          "oklch(60.7% 0.134 140.1)",
+          "oklch(72.1% 0.114 140.1)",
+          "oklch(83.6% 0.093 140.1)",
+          "oklch(95.0% 0.072 140.1)"
+        ]
+      },
+      "warn": {
+        "role": "tertiary",
+        "displayName": "Status Amber",
+        "canonical": "#f6c445",
+        "tonalRamp": [
+          "oklch(15.0% 0.060 86.5)",
+          "oklch(26.4% 0.083 86.5)",
+          "oklch(37.9% 0.105 86.5)",
+          "oklch(49.3% 0.128 86.5)",
+          "oklch(60.7% 0.148 86.5)",
+          "oklch(72.1% 0.125 86.5)",
+          "oklch(83.6% 0.102 86.5)",
+          "oklch(95.0% 0.080 86.5)"
+        ]
+      },
+      "bad": {
+        "role": "tertiary",
+        "displayName": "Status Red",
+        "canonical": "#ff8a8a",
+        "tonalRamp": [
+          "oklch(15.0% 0.057 20.9)",
+          "oklch(26.4% 0.079 20.9)",
+          "oklch(37.9% 0.100 20.9)",
+          "oklch(49.3% 0.122 20.9)",
+          "oklch(60.7% 0.141 20.9)",
+          "oklch(72.1% 0.119 20.9)",
+          "oklch(83.6% 0.097 20.9)",
+          "oklch(95.0% 0.076 20.9)"
+        ]
+      },
+      "tint-good": {
+        "role": "tertiary",
+        "displayName": "Green Tint",
+        "canonical": "#1d2a20",
+        "tonalRamp": [
+          "oklch(15.0% 0.010 151.5)",
+          "oklch(26.4% 0.014 151.5)",
+          "oklch(37.9% 0.018 151.5)",
+          "oklch(49.3% 0.022 151.5)",
+          "oklch(60.7% 0.025 151.5)",
+          "oklch(72.1% 0.022 151.5)",
+          "oklch(83.6% 0.018 151.5)",
+          "oklch(95.0% 0.014 151.5)"
+        ]
+      },
+      "tint-warn": {
+        "role": "tertiary",
+        "displayName": "Amber Tint",
+        "canonical": "#2d2219",
+        "tonalRamp": [
+          "oklch(15.0% 0.009 60.8)",
+          "oklch(26.4% 0.013 60.8)",
+          "oklch(37.9% 0.016 60.8)",
+          "oklch(49.3% 0.020 60.8)",
+          "oklch(60.7% 0.023 60.8)",
+          "oklch(72.1% 0.020 60.8)",
+          "oklch(83.6% 0.016 60.8)",
+          "oklch(95.0% 0.012 60.8)"
+        ]
+      },
+      "tint-bad": {
+        "role": "tertiary",
+        "displayName": "Red Tint",
+        "canonical": "#2c1b1d",
+        "tonalRamp": [
+          "oklch(15.0% 0.011 11.5)",
+          "oklch(26.4% 0.015 11.5)",
+          "oklch(37.9% 0.019 11.5)",
+          "oklch(49.3% 0.023 11.5)",
+          "oklch(60.7% 0.027 11.5)",
+          "oklch(72.1% 0.023 11.5)",
+          "oklch(83.6% 0.019 11.5)",
+          "oklch(95.0% 0.015 11.5)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name in the Today greeting, on one line; 20px on phones."
+      },
+      "metric": {
+        "displayName": "Metric",
+        "purpose": "The figure on a stat card; 20px on phones, quieter than today's weights."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Workout name and the goal heading."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Lift names, targets and primary button text."
+      },
+      "card-title": {
+        "displayName": "Card title",
+        "purpose": "Card headings, insight titles, the Tell Claude row."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Reasons, units, captions and footers. The smallest size."
+      },
+      "target": {
+        "displayName": "Target",
+        "purpose": "Today's weight for each lift and the current set: the largest text on the dashboard."
+      }
+    },
+    "shadows": [
+      {
+        "name": "float",
+        "value": "0 10px 28px -12px rgb(0 0 0 / 0.5)",
+        "purpose": "Phone navigation dock."
+      },
+      {
+        "name": "popover",
+        "value": "0 25px 50px -12px rgb(0 0 0 / 0.25)",
+        "purpose": "Account menu and copy confirmation."
+      }
+    ],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      },
+      {
+        "name": "dashboard-wide",
+        "value": "85rem"
+      }
+    ],
+    "gradients": [
+      {
+        "name": "wash-good",
+        "value": "linear-gradient(170deg, #15291a 0%, #142319 40%, #141c17 100%)",
+        "border": "#21352a"
+      },
+      {
+        "name": "wash-warn",
+        "value": "linear-gradient(170deg, #2f2216 0%, #2b2118 35%, #221b1d 100%)",
+        "border": "#3a2d21"
+      },
+      {
+        "name": "wash-bad",
+        "value": "linear-gradient(170deg, #2f1b1d 0%, #271a1c 50%, #1f1819 100%)",
+        "border": "#3a2427"
+      },
+      {
+        "name": "figure-glow",
+        "value": "radial-gradient(closest-side, #1c1c20, #151517 70%, transparent)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one primary action of a card.",
+      "html": "<button class=\"ds-primary\">Continue your workout<svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m9 18 6-6-6-6\"/></svg></button>",
+      "css": ".ds-primary{font-family:'Inter Variable',ui-sans-serif,system-ui,sans-serif;display:flex;width:100%;min-height:44px;align-items:center;justify-content:space-between;gap:8px;padding:0 20px;border:0;border-radius:9999px;background:var(--color-text,#f4f4f5);color:var(--color-bg,#111113);font-size:14px;font-weight:600;cursor:pointer} .ds-primary:hover{background:var(--color-text-2,#d7d7db)} .ds-primary:focus-visible{outline:2px solid var(--color-text,#f4f4f5);outline-offset:2px}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "button",
+      "refersTo": "segmented",
+      "description": "Switches a view; the selected option is a white pill.",
+      "html": "<div class=\"ds-seg\" role=\"group\" aria-label=\"Side\"><button aria-pressed=\"true\">Front</button><button aria-pressed=\"false\">Back</button></div>",
+      "css": ".ds-seg{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--color-line,#2a2a2e);border-radius:9999px;background:var(--color-surface,#19191b)} .ds-seg button{font-family:'Inter Variable',ui-sans-serif,system-ui,sans-serif;padding:6px 12px;border:0;border-radius:9999px;background:transparent;color:var(--color-muted,#a1a1aa);font-size:14px;font-weight:500;cursor:pointer} .ds-seg button[aria-pressed=true]{background:var(--color-text,#f4f4f5);color:var(--color-bg,#111113)} .ds-seg button:focus-visible{outline:2px solid var(--color-text,#f4f4f5);outline-offset:2px}"
+    },
+    {
+      "name": "Stat Card",
+      "kind": "card",
+      "refersTo": "card-stat",
+      "description": "A linked figure with unit, small graphic and footer in words.",
+      "html": "<a class=\"ds-stat\" href=\"#\"><span class=\"ds-head\">Volume<svg aria-hidden=\"true\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></span><span class=\"ds-value\">7,170</span><span class=\"ds-note\">kg lifted this week</span><span class=\"ds-graphic\"><i style=\"height:24px\"></i><i style=\"height:26px\"></i><i style=\"height:28px\"></i><i style=\"height:30px\"></i><i style=\"height:32px\"></i><i style=\"height:33px\"></i><i style=\"height:36px\"></i><i style=\"height:12px\"></i></span><span class=\"ds-foot\">Last 8 weeks · this one so far</span></a>",
+      "css": ".ds-stat{font-family:'Inter Variable',ui-sans-serif,system-ui,sans-serif;display:flex;flex-direction:column;min-height:168px;width:190px;padding:18px;border:1px solid var(--color-line,#2a2a2e);border-radius:18px;background:var(--color-surface,#19191b);color:var(--color-text,#f4f4f5);text-decoration:none} .ds-stat:hover{border-color:var(--color-line-strong,#4a4a52)} .ds-stat .ds-head{display:flex;justify-content:space-between;font-size:13px;font-weight:500;color:var(--color-text,#f4f4f5)} .ds-stat .ds-head svg{color:var(--color-muted,#a1a1aa)} .ds-stat .ds-value{margin-top:12px;font-size:22px;line-height:1;letter-spacing:-0.03em;font-variant-numeric:tabular-nums} .ds-stat .ds-note{margin-top:6px;font-size:12px;color:var(--color-muted,#a1a1aa)} .ds-stat .ds-graphic{display:flex;flex:1;align-items:flex-end;gap:4px;padding:8px 0} .ds-stat .ds-foot{display:flex;justify-content:space-between;font-size:12px;color:var(--color-muted,#a1a1aa)} .ds-stat .ds-graphic i{flex:1;border-radius:4px;background:var(--color-chart,#6c86d9);opacity:.7} .ds-stat .ds-graphic i:last-child{background:var(--color-text,#f4f4f5);opacity:1} .ds-stat:focus-visible{outline:2px solid var(--color-text,#f4f4f5);outline-offset:2px}"
+    },
+    {
+      "name": "Status Stat Card",
+      "kind": "card",
+      "refersTo": "card-stat",
+      "description": "A stat card with a green wash, used only for a real status that the footer states.",
+      "html": "<a class=\"ds-good\" href=\"#\"><span class=\"ds-head\">Sessions this week<svg aria-hidden=\"true\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></span><span class=\"ds-value\">2</span><span class=\"ds-note\">of 4 sessions</span><span class=\"ds-graphic\"><i class=\"ds-on\"></i><i class=\"ds-on\"></i><i></i><i></i></span><span class=\"ds-foot\"><span>On pace</span><span>Mon–Sun</span></span></a>",
+      "css": ".ds-good{font-family:'Inter Variable',ui-sans-serif,system-ui,sans-serif;display:flex;flex-direction:column;min-height:168px;width:190px;padding:18px;border:1px solid var(--color-line,#2a2a2e);border-radius:18px;background:var(--color-surface,#19191b);color:var(--color-text,#f4f4f5);text-decoration:none} .ds-good:hover{border-color:var(--color-line-strong,#4a4a52)} .ds-good .ds-head{display:flex;justify-content:space-between;font-size:13px;font-weight:500;color:var(--color-text,#f4f4f5)} .ds-good .ds-head svg{color:var(--color-muted,#a1a1aa)} .ds-good .ds-value{margin-top:12px;font-size:22px;line-height:1;letter-spacing:-0.03em;font-variant-numeric:tabular-nums} .ds-good .ds-note{margin-top:6px;font-size:12px;color:var(--color-muted,#a1a1aa)} .ds-good .ds-graphic{display:flex;flex:1;align-items:flex-end;gap:4px;padding:8px 0} .ds-good .ds-foot{display:flex;justify-content:space-between;font-size:12px;color:var(--color-muted,#a1a1aa)} .ds-good,.ds-good:hover{background:linear-gradient(170deg,#15291a 0%,#142319 40%,#141c17 100%)} .ds-good{border-color:#21352a} .ds-good .ds-graphic i{flex:1;height:6px;border-radius:9999px;background:rgb(244 244 245/.15)} .ds-good .ds-graphic i.ds-on{background:var(--color-text,#f4f4f5)} .ds-good:focus-visible{outline:2px solid var(--color-text,#f4f4f5);outline-offset:2px}"
+    },
+    {
+      "name": "Workout Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Each lift with its target, direction and reason.",
+      "html": "<section class=\"ds-card\"><h2>Lower A</h2><p class=\"ds-meta\">Today’s workout · about 55 min</p><div class=\"ds-row\"><p><b>Back squat</b><span>3 × 10 at 75 kg <em>↓ Lower</em></span></p><small>Missed twice in a row. Drop to 75 kg, about 10% less.</small></div></section>",
+      "css": ".ds-card{font-family:'Inter Variable',ui-sans-serif,system-ui,sans-serif;padding:16px;border:1px solid var(--color-line,#2a2a2e);border-radius:18px;background:var(--color-surface,#19191b);color:var(--color-text,#f4f4f5)} .ds-card h2{margin:0;font-size:18px;font-weight:500} .ds-card .ds-meta{margin:0 0 12px;font-size:12px;color:var(--color-muted,#a1a1aa)} .ds-card .ds-row{padding:6px 0;border-top:1px solid var(--color-line,#2a2a2e)} .ds-card .ds-row p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;margin:0;font-size:14px;font-variant-numeric:tabular-nums} .ds-card b{font-weight:500} .ds-card em{font-style:normal;font-size:12px;color:var(--color-warn,#f6c445)} .ds-card small{font-size:12px;color:var(--color-muted,#a1a1aa)}"
+    },
+    {
+      "name": "Sidebar Navigation",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "Wide-screen section links with the active item filled.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 10.5 12 3l9 7.5V21H3z\"/><path d=\"M9 21v-7h6v7\"/></svg>Today</a><a href=\"#\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/></svg>Goals</a></nav>",
+      "css": ".ds-nav{font-family:'Inter Variable',ui-sans-serif,system-ui,sans-serif;display:flex;flex-direction:column;gap:4px;width:218px;padding:18px;background:var(--color-surface,#19191b)} .ds-nav a{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:12px;color:var(--color-text-2,#d7d7db);font-size:13.5px;text-decoration:none} .ds-nav a:hover{color:var(--color-text,#f4f4f5)} .ds-nav a[aria-current=page]{background:var(--color-surface-2,#222225);color:var(--color-text,#f4f4f5);font-weight:600} .ds-nav a:focus-visible{outline:2px solid var(--color-text,#f4f4f5);outline-offset:2px}"
+    },
+    {
+      "name": "Tell Claude Row",
+      "kind": "custom",
+      "refersTo": "tell-claude-row",
+      "description": "The workout card's last row: a phrase to tell Claude, with a Copy pill.",
+      "html": "<div class=\"ds-bar\"><span class=\"ds-disc\"><svg aria-hidden=\"true\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3c.6 4.8 4.2 8.4 9 9-4.8.6-8.4 4.2-9 9-.6-4.8-4.2-8.4-9-9 4.8-.6 8.4-4.2 9-9z\"/></svg></span><p><span>Tell Claude: </span>What should I lift today, and why?</p><button>Copy</button></div>",
+      "css": ".ds-bar{font-family:'Inter Variable',ui-sans-serif,system-ui,sans-serif;display:flex;align-items:center;gap:12px;padding:12px 0 0;border-top:1px solid var(--color-line,#2a2a2e);color:var(--color-text,#f4f4f5)} .ds-bar .ds-disc{display:flex;width:28px;height:28px;align-items:center;justify-content:center;border-radius:9999px;background:var(--color-tint-warn,#2d2219);color:var(--color-muscle,#ee8079)} .ds-bar p{flex:1;margin:0;font-size:13px} .ds-bar p span{color:var(--color-muted,#a1a1aa)} .ds-bar button{font-family:'Inter Variable',ui-sans-serif,system-ui,sans-serif;min-height:32px;padding:0 16px;border:1px solid var(--color-line-strong,#4a4a52);border-radius:9999px;background:transparent;color:var(--color-text,#f4f4f5);font-size:12px;font-weight:600;cursor:pointer} .ds-bar button:hover{background:var(--color-surface-2,#222225)} .ds-bar button:focus-visible{outline:2px solid var(--color-text,#f4f4f5);outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Training Day at a Glance",
+    "overview": "A near-black page holding flat, thinly bordered cards, set in one sans-serif family. The screen answers what to lift today and why before it shows anything else: the workout, each next weight and its reason sit where they are seen first, beside a large figure of the muscles trained this week. Numbers are large and light in weight; the words that explain them are small, plain and always present.\n\nThe mood is calm and factual. Brightness is spent on text and on the white pill that carries the next action. Colour is information: coral marks muscles, blue marks past values in charts, and green, amber and red report a real status that the card also states in words. The theme is dark only.\n\nThis system records every app screen and public page and the shared navigation, headers, cards, buttons and muscle figure.",
+    "keyCharacteristics": [
+      "Dark only, with depth from three neutral steps and 1px borders.",
+      "One family (Inter), large regular-weight figures, 12px as the smallest text.",
+      "White pill for the primary action and the selected option.",
+      "Rounded cards (14px on phones, 18px from 768px).",
+      "Every number comes with its unit, date or period in words.",
+      "Original muscle figure as the one large illustration."
+    ],
+    "rules": [
+      {
+        "name": "The Status-With-Words Rule",
+        "body": "A card takes a green, amber or red wash only when it reports a real status, and the card says that status in words. A card with no status stays Card Black.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Home for Color Rule",
+        "body": "Colour tokens are defined in `web-1.0/src/styles.css`; the default Tailwind palette is switched off.",
+        "section": "colors"
+      },
+      {
+        "name": "The Twelve Floor Rule",
+        "body": "No text is smaller than 12px.",
+        "section": "typography"
+      },
+      {
+        "name": "The Steady Digits Rule",
+        "body": "Weights, sets, times and metrics use tabular figures, and a number stays on the same line as its \"kg\".",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Card Rule",
+        "body": "Cards in the page flow carry a border and no shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** put the workout, each next weight and its reason ahead of every other figure.",
+      "**Do** give each number its unit and its date or period in words.",
+      "**Do** state a status in words wherever a status colour appears (The Status-With-Words Rule).",
+      "**Do** use the white pill for the primary action and the selected option.",
+      "**Do** separate parts of a card with hairlines and keep cards flat.",
+      "**Do** keep text at 12px or larger and meet WCAG 2.2 AA contrast, keyboard and screen reader support."
+    ],
+    "donts": [
+      "**Don't** define a colour outside the global stylesheet.",
+      "**Don't** wash a card in green, amber or red for decoration.",
+      "**Don't** show a row of equal boxes of unexplained numbers.",
+      "**Don't** add a small label above a page or card heading.",
+      "**Don't** make anything look usable unless it works.",
+      "**Don't** use another product's name, logo, wording or artwork."
+    ]
+  }
+}
