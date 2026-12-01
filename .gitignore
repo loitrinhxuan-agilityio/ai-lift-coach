@@ -1,0 +1,6 @@
+# Reference captures: contain personal data, never commit
+docs/reference/
+# Design tool, kept on this computer only. To reinstall:
+# npx --yes impeccable@4.12.1 install --yes --providers=claude --scope=project --no-hooks
+.claude/skills/impeccable/
+.claude/agents/impeccable-*.md
